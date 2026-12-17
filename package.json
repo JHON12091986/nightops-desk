@@ -1,0 +1,25 @@
+{
+  "name": "nightops-desk",
+  "version": "1.0.0",
+  "description": "Overnight incident and tech debt watcher using Omega SDK",
+  "main": "src/index.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test test/workflow.test.mjs"
+  },
+  "keywords": [
+    "omega",
+    "agents",
+    "watcher",
+    "incident",
+    "tech-debt"
+  ],
+  "author": "NightOps Team",
+  "license": "ISC",
+  "dependencies": {
+    "@future-agi/omega-core": "^1.5.0",
+    "@future-agi/omega-memory": "^1.5.0",
+    "@future-agi/omega-sdk": "^1.5.0"
+  }
+}
